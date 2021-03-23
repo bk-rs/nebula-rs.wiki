@@ -14,5 +14,5 @@ Ref https://docs.nebula-graph.io/2.0/2.quick-start/3.connect-to-nebula-graph/#us
 wget https://github.com/vesoft-inc/nebula-console/releases/download/v2.0.0-ga/nebula-console-linux-amd64-v2.0.0-ga
 
 sudo mv nebula-console-linux-amd64-v2.0.0-ga /usr/local/bin/nebula-console
-chmod +x /usr/local/bin/nebula-console
+sudo chmod +x /usr/local/bin/nebula-console
 ```
