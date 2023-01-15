@@ -1,0 +1,22 @@
+## Install Nebula Graph 3.x on Ubuntu 20.04
+
+Ref https://docs.nebula-graph.io/3.3.0/2.quick-start/2.install-nebula-graph/
+
+```
+wget https://oss-cdn.nebula-graph.com.cn/package/3.3.0/nebula-graph-3.3.0.ubuntu2004.amd64.deb
+
+sudo dpkg -i nebula-graph-3.3.0.ubuntu2004.amd64.deb
+
+/usr/local/nebula/bin/nebula-graphd --version
+```
+
+Ref https://docs.nebula-graph.io/3.3.0/2.quick-start/3.connect-to-nebula-graph/
+
+```
+wget https://github.com/vesoft-inc/nebula-console/releases/download/v3.3.1/nebula-console-linux-amd64-v3.3.1
+
+sudo mv nebula-console-linux-amd64-v3.3.1 /usr/local/bin/nebula-console
+sudo chmod +x /usr/local/bin/nebula-console
+
+nebula-console -v
+```
