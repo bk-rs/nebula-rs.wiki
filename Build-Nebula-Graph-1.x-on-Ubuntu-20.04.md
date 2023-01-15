@@ -1,6 +1,6 @@
 ## Build Nebula Graph 1.x on Ubuntu 20.04
 
-First of all, [build fbthrift](https://github.com/bk-rs/fbthrift-git-rs/wiki/Build-fbthrift-on-Ubuntu-20.04)
+First of all, [build fbthrift](https://github.com/bk-rs/fbthrift-git-rs/wiki/Build-fbthrift-on-Ubuntu)
 
 ```
 sudo apt install -y libreadline-dev
@@ -12,7 +12,7 @@ sudo apt install -y libreadline-dev
 cd ~
 git clone https://github.com/vesoft-inc/nebula.git && cd nebula
 
-git checkout -b v1.2.0
+git checkout -b v1.2.1
 
 sed -i 's/^DEFINE_uint32(max_batch_size, 256,/DEFINE_uint32(max_batch_size, 512,/' src/kvstore/raftex/RaftPart.cpp
 
