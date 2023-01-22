@@ -15,7 +15,7 @@ Ref https://docs.nebula-graph.io/3.3.0/2.quick-start/3.connect-to-nebula-graph/
 ```
 wget https://github.com/vesoft-inc/nebula-console/releases/download/v3.3.1/nebula-console-linux-amd64-v3.3.1
 
-sudo mv nebula-console-linux-amd64-v3.3.1 /usr/local/bin/nebula-console
+sudo mv nebula-console-linux-amd64-v3.3.1 /usr/local/bin/nebula-console-v3
 sudo chmod +x /usr/local/bin/nebula-console-v3
 
 nebula-console-v3 -v
