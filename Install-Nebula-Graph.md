@@ -19,6 +19,8 @@ sudo mv nebula-console-linux-amd64-v3.3.1 /usr/local/bin/nebula-console
 sudo chmod +x /usr/local/bin/nebula-console-v3
 
 nebula-console-v3 -v
+
+nebula-console-v3 -addr 127.0.0.1 -port 9669 -u root -p password
 ```
 
 ## Install Nebula Graph 2.x on Ubuntu 20.04
@@ -32,5 +34,7 @@ sudo mv nebula-console-linux-amd64-v2.6.0 /usr/local/bin/nebula-console-v2
 sudo chmod +x /usr/local/bin/nebula-console-v2
 
 nebula-console-v2 -v
+
+nebula-console-v2 -addr 127.0.0.1 -port 9669 -u root -p password
 ```
 
