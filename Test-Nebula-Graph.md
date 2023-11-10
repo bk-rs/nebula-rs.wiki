@@ -4,10 +4,11 @@
 
 ```
 cd ~
-git clone --branch v3.3.0 git@github.com:vesoft-inc/nebula-docker-compose.git nebula-docker-compose-v3
+git clone --branch release-3.6 git@github.com:vesoft-inc/nebula-docker-compose.git nebula-docker-compose-v3
 cd nebula-docker-compose-v3
-docker-compose up -d
-cd
+docker compose up -d
+
+docker compose down -v
 ```
 
 ```
