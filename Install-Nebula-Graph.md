@@ -1,3 +1,5 @@
+# Install Nebula Graph
+
 ## Install Nebula Graph 3.x on Ubuntu 20.04
 
 Ref https://docs.nebula-graph.io/3.3.0/2.quick-start/2.install-nebula-graph/
